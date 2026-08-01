@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c63e270a-c7b5-4e5c-8be7-cfa735f0e3f3",
+    "title": "Coffee",
+    "amount": 5.5,
+    "category": "Food",
+    "date": "2026-07-30"
+  },
+  {
+    "id": "798c9ca9-ef36-4f0e-8612-56371109e909",
+    "title": "Bus ticket",
+    "amount": 2.5,
+    "category": "Transport",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "39ec3194-b565-49a8-aa46-7b0e76280361",
+    "title": "Grocery shopping",
+    "amount": 45.0,
+    "category": "Food",
+    "date": "2026-08-01"
+  }
+]
